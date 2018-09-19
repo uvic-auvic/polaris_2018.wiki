@@ -7,6 +7,12 @@ Make sure to also check out ROS tutorials at http://wiki.ros.org/ROS/Tutorials.
 |package|Purpose|
 |---|---|
 |Monitor| To monitor the computer system: such as devices attached, resource usage and OS errors|
+|Naviagtion|Processes what the motors should do while considering vehicle dynamics|
+|Peripherals|Implementation of low hardware control|
+|DSP|Code to allow digital signal processing|
+|Webgui|Host a server that displays the GUI|
+|Vision|Focuses on recognizing pre-chosen objects|
+|AI|The decision maker of the submarine|
 
 # Nodes
 
