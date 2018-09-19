@@ -4,6 +4,10 @@ Make sure to also check out ROS tutorials at http://wiki.ros.org/ROS/Tutorials.
 
 # Packages
 
+|package|Purpose|
+|---|---|
+|Monitor| To monitor the computer system: such as devices attached, resource usage and OS errors
+|
 # Nodes
 
 | Node |  Package | Purpose |
