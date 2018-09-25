@@ -19,3 +19,6 @@ Make sure to also check out ROS tutorials at http://wiki.ros.org/ROS/Tutorials.
 | Node |  Package | Purpose |
 |---|---|---|
 |[Serial Manager](https://github.com/uvic-auvic/polaris/wiki/Serial-Manager) | Monitor | To find the location of devices on serial ports and make that information available via service call|
+|Hydrophones|Peripherals|Enumerates hardware settings and low level calls to the hydrophone hardware|
+|Motor Controller|Peripherals|Enumerates hardware settings and low level calls to the motor controller hardware|
+|Power Board|Peripherals|Enumerates hardware settings and low level calls to the motor controller hardware|
