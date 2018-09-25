@@ -18,4 +18,4 @@ Make sure to also check out ROS tutorials at http://wiki.ros.org/ROS/Tutorials.
 
 | Node |  Package | Purpose |
 |---|---|---|
-|Serial Manager | Monitor | To find the location of devices on serial ports and make that information available via service call|
+|[Serial Manager](https://github.com/uvic-auvic/polaris/wiki/Serial-Manager) | Monitor | To find the location of devices on serial ports and make that information available via service call|
